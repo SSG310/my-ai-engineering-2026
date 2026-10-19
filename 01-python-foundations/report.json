@@ -1,0 +1,16 @@
+[
+  {
+    "filename": "sample1.txt",
+    "word_count": 15,
+    "top_keywords": [
+      "machine",
+      "learning",
+      "test",
+      "file",
+      "about",
+      "artificial",
+      "intelligence",
+      "powerful"
+    ]
+  }
+]
