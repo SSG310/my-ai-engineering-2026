@@ -1,5 +1,34 @@
 [
   {
+    "filename": "sample3.txt",
+    "word_count": 12,
+    "top_keywords": [
+      "fastapi",
+      "makes",
+      "building",
+      "apis",
+      "fast",
+      "easy",
+      "automatic",
+      "validation",
+      "documentation"
+    ]
+  },
+  {
+    "filename": "sample2.txt",
+    "word_count": 12,
+    "top_keywords": [
+      "python",
+      "popular",
+      "programming",
+      "language",
+      "data",
+      "science",
+      "machine",
+      "learning"
+    ]
+  },
+  {
     "filename": "sample1.txt",
     "word_count": 15,
     "top_keywords": [
